@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pypdf
+langchain-core
+langchain-community
+langchain-google-genai
+chromadb

@@ -1,0 +1,27 @@
+# Vector store — rebuilds on deploy
+chroma_db/
+
+# Environment variables — never push secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data files
+data/course_requirements.json
+data/course_requirements_normalized.json
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

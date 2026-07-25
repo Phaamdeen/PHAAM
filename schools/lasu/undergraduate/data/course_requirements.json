@@ -1,0 +1,410 @@
+{
+  "Accounting": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Social Science",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from Social Science"
+  },
+  "Accounting Education": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Social Science",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from Social Science"
+  },
+  "Aerospace Engineering": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Further Mathematics, and any subject from Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "Agricultural Economics and Farm Management": {
+    "olevel_raw": "English Language, Chemistry, Biology or Agricultural Science, and any subject from Mathematics, Physics, Geography, Economics, Science",
+    "jamb_raw": "ENG, CHE, BIO or AGR, and any subject from MAT, PHY"
+  },
+  "Agricultural Extension and Rural Development": {
+    "olevel_raw": "English Language, Chemistry, Biology or Agricultural Science, and any subject from Mathematics, Physics, Geography, Economics, Science",
+    "jamb_raw": "ENG, CHE, BIO or AGR, and any subject from MAT, PHY"
+  },
+  "Animal Science": {
+    "olevel_raw": "English Language, Chemistry, Biology or Agricultural Science, and any subject from Mathematics, Physics, Geography, Economics, Science",
+    "jamb_raw": "ENG, CHE, BIO or AGR, and any subject from MAT, PHY"
+  },
+  "Arabic": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, ARA, and any subject from Arts or Social Science"
+  },
+  "Arabic Education": {
+    "olevel_raw": "English Language, Arabic, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, ARA, and any subject from Arts or Social Science"
+  },
+  "Architecture": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Technical Drawing, Geography, Fine Arts, Biology, Economics",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from CHE, GEO, ART, ECO"
+  },
+  "Banking and Finance": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Commerce, Office Practice, Accounting",
+    "jamb_raw": "ENG, MAT, ECO, GOV or GEO"
+  },
+  "Biochemistry": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, BIO, CHE, PHY or MAT"
+  },
+  "Biology Education": {
+    "olevel_raw": "English Language, Mathematics, Biology, Chemistry, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, BIO, and any subject from CHE, MAT, PHY"
+  },
+  "Botany": {
+    "olevel_raw": "English Language, Mathematics, Chemistry, Biology, and any subject from Physics, Science",
+    "jamb_raw": "ENG, BIO, CHE, and any subject from Science"
+  },
+  "Building": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Technical Drawing, Economics, Geography, Wood Work, Building Construction",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from ECO, GEO, CHE"
+  },
+  "Business Administration": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Geography, Accounting, Commerce, Government, Economics",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from COM, GEO, GOV"
+  },
+  "Business Education": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Commerce, Accounting, Business Method, Arts or Social Science, Book Keeping",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from LIT, GEO, Arts"
+  },
+  "Chemical Engineering": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "Chemistry": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, CHE, and any subject from PHY, BIO, MAT"
+  },
+  "Chemistry Education": {
+    "olevel_raw": "English Language, Mathematics, Chemistry, Biology, and any subject from Physics, Agricultural Science",
+    "jamb_raw": "ENG, CHE, and any subject from PHY, BIO, MAT"
+  },
+  "Christian Religious Studies": {
+    "olevel_raw": "English Language, Christian Religious Studies, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, CRS, and any subject from Arts"
+  },
+  "Christian Religious Studies Education": {
+    "olevel_raw": "English Language, Christian Religious Studies, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, CRS, and any subject from Arts, Arts or Social Science or Science"
+  },
+  "Civil Engineering": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Technical Drawing, Further Mathematics, Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "Common/Civil Law": {
+    "olevel_raw": "English Language, Mathematics, Literature In English, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Computer Science": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Further Mathematics, Computer Studies, Science",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from BIO, CHE, AGR, ECO, GEO"
+  },
+  "Computer Science Education": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "Crop Production": {
+    "olevel_raw": "English Language, Chemistry, Biology or Agricultural Science, and any subject from Mathematics, Physics, Geography, Economics, Science",
+    "jamb_raw": "ENG, CHE, BIO or AGR, and any subject from MAT, PHY"
+  },
+  "Cyber Security": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Further Mathematics, Computer Studies, Science",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from BIO, CHE, AGR, ECO, GEO"
+  },
+  "Data Science": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Further Mathematics, Computer Studies, Science",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from BIO, CHE, AGR, ECO, GEO"
+  },
+  "Dentistry": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, CHE, BIO, and any subject from Science"
+  },
+  "Early Childhood Education": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Economics": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from Arts or Social Science"
+  },
+  "Economics Education": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from GEO, HIS, Arts"
+  },
+  "Educational Management": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from Arts or Social Science"
+  },
+  "Educational Technology": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Electronics and Computer Engineering": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "English Education": {
+    "olevel_raw": "English Language, Literature In English, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, LIT, and any subject from Arts, Arts or Social Science or Science"
+  },
+  "English Language": {
+    "olevel_raw": "English Language, Literature In English, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, LIT, and any subject from Arts, Arts or Social Science"
+  },
+  "Environmental Management": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Physics, Chemistry, Geography, Economics, Biology, Data Processing",
+    "jamb_raw": "ENG, and any subject from PHY, CHE, MAT, GEO, BIO, AGR"
+  },
+  "Estate Management": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Chemistry, Physics, Commerce, Biology, Technical Drawing, Geography",
+    "jamb_raw": "ENG, MAT, and any subject from ECO, CHE, PHY, GEO, BIO"
+  },
+  "Fine Arts": {
+    "olevel_raw": "English Language, and any subject from Geography, Economics, Metal Work, Dyeing and Bleaching, Science, Arts",
+    "jamb_raw": "ENG, and any subject from GEO, ECO, Arts, Science"
+  },
+  "Fisheries and Aquatic Biology": {
+    "olevel_raw": "English Language, Mathematics, Chemistry, Biology or Agricultural Science, and any subject from Physics, Geography, Economics",
+    "jamb_raw": "ENG, CHE, BIO or AGR, and any subject from PHY, MAT"
+  },
+  "French": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "French Language Education": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Geography and Planning": {
+    "olevel_raw": "English Language, Mathematics, Geography, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, GEO, and any subject from Arts or Social Science"
+  },
+  "Geography Education": {
+    "olevel_raw": "English Language, Mathematics, Geography, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, GOV or ECO, and any subject from Arts or Social Science"
+  },
+  "Guidance and Counselling": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Health Education": {
+    "olevel_raw": "English Language, Biology or Agricultural Science, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "History and International Studies": {
+    "olevel_raw": "English Language, Government or History, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, GOV or HIS, and any subject from Arts or Social Science"
+  },
+  "History Education": {
+    "olevel_raw": "English Language, History or Government, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, GOV or HIS, and any subject from Arts or Social Science, PHY, Arts or Social Science"
+  },
+  "Industrial Design": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Technical Drawing, Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "Industrial Engineering and Production": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Physics, Chemistry, Biology, Geography, Economics, Technical Drawing",
+    "jamb_raw": "ENG, and any subject from MAT, PHY, CHE, GEO, ECO, BIO"
+  },
+  "Industrial Relations and Personnel Management": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from Arts or Social Science or Science"
+  },
+  "Information and Communication Technology": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Further Mathematics, Computer Studies, Science",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from BIO, CHE, AGR, ECO, GEO"
+  },
+  "Insurance": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Geography, Accounting, Commerce, Business Method, Government, Statistics",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from GEO, COM"
+  },
+  "Islamic and Common Law": {
+    "olevel_raw": "English Language, Mathematics, Literature In English, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Islamic Religious Studies": {
+    "olevel_raw": "English Language, Islamic Religious Studies or Arabic , and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, IRS, and any subject from Arts"
+  },
+  "Islamic Religious Studies Education": {
+    "olevel_raw": "English Language, Islamic Religious Studies, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, IRS or ARA, and any subject from Arts or Social Science"
+  },
+  "Library and Information Science": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Linguistics": {
+    "olevel_raw": "English Language, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Local Government Development and Administration": {
+    "olevel_raw": "English Language, Economics, Government or History, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, ECO, GOV or HIS, and any subject from Arts or Social Science or Science"
+  },
+  "Logistics and Supply Chain Management": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Science, Trade or Social Science, Government",
+    "jamb_raw": "ENG, MAT or PHY, and any subject from Arts or Social Science or Science"
+  },
+  "Marketing": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Marketing, Commerce, Book Keeping, Economics, Accounting, Government",
+    "jamb_raw": "ENG, MAT, ECO, and any subject from Social Science, GOV"
+  },
+  "Mass Communication": {
+    "olevel_raw": "English Language, Mathematics, Literature In English, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Mathematics": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Biology, Economics, Geography",
+    "jamb_raw": "ENG, MAT, CHE, PHY"
+  },
+  "Mathematics Education": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Science",
+    "jamb_raw": "ENG, MAT, and any subject from PHY, CHE, BIO"
+  },
+  "Mechanical Engineering": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE"
+  },
+  "Medical Laboratory Science": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Medicine and Surgery": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Microbiology": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, BIO, CHE, PHY or MAT"
+  },
+  "Music": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Music Education": {
+    "olevel_raw": "English Language, and any subject from AGS",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Nursing": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Peace Studies": {
+    "olevel_raw": "English Language, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, GOV, and any subject from Social Science"
+  },
+  "Pharmacology": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Pharmacy": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Philosophy": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science or Science"
+  },
+  "Physical and Health Education": {
+    "olevel_raw": "English Language, Biology or Agricultural Science, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, BIO, and any subject from Arts or Social Science or Science"
+  },
+  "Physics": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, and any subject from Science",
+    "jamb_raw": "ENG, MAT, PHY, CHE or BIO"
+  },
+  "Physics Education": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Science",
+    "jamb_raw": "ENG, PHY, MAT or CHE, and any subject from Science"
+  },
+  "Physiology": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Physiotheraphy": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Political Science": {
+    "olevel_raw": "English Language, Mathematics, Government or History, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, MAT, GOV or HIS, and any subject from Arts or Social Science"
+  },
+  "Political Science Education": {
+    "olevel_raw": "English Language, Mathematics, Government or History, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, GOV or HIS, and any subject from Arts or Social Science"
+  },
+  "Portuguese/English": {
+    "olevel_raw": "English Language, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Project Management Technology": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Economics, Physics, Biology, Government, Social Science, Science",
+    "jamb_raw": "ENG, and any subject from MAT, ECO, GEO, CHE, PHY, BIO"
+  },
+  "Psychology": {
+    "olevel_raw": "English Language, Mathematics, Biology, and any subject from Commerce, Economics, Geography, Government",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science, Science, Arts or Social Science"
+  },
+  "Public Administration": {
+    "olevel_raw": "English Language, Mathematics, Government, Economics, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, MAT, ECO, GOV"
+  },
+  "Quantity Surveying": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Technical Drawing, Geography, Economics, Biology",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from ECO, GEO, CHE"
+  },
+  "Radiography and Radiation Science": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Science Laboratory Technology": {
+    "olevel_raw": "English Language, Mathematics, Physics, Chemistry, Biology",
+    "jamb_raw": "ENG, PHY, CHE, BIO"
+  },
+  "Social Studies and Civic Education": {
+    "olevel_raw": "English Language, Civic Education or Government, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Sociology": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Arts, Social Science, Science or Trade",
+    "jamb_raw": "ENG, GOV or HIS, and any subject from ECO, COM, Arts or Social Science"
+  },
+  "Software Engineering": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Further Mathematics, Computer Studies, Science",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from BIO, CHE, AGR, ECO, GEO"
+  },
+  "Special Education": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Survey and Geo-Informatics": {
+    "olevel_raw": "English Language, Mathematics, Physics, and any subject from Chemistry, Technical Drawing, Data Processing, Geography, Economics, Biology",
+    "jamb_raw": "ENG, MAT, PHY, and any subject from ECO, GEO, CHE, BIO"
+  },
+  "Taxation": {
+    "olevel_raw": "English Language, Mathematics, Economics, and any subject from Book Keeping, Accounting, Commerce, Office Practice, Government, Civic Education",
+    "jamb_raw": "ENG, MAT, and any subject from COM, GOV, P_A, ECO"
+  },
+  "Theatre and Film Arts": {
+    "olevel_raw": "English Language, Literature In English, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, LIT, and any subject from Arts, Arts or Social Science"
+  },
+  "Transport Management and Operations": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Science, Trade or Social Science, Government",
+    "jamb_raw": "ENG, MAT or PHY, and any subject from Arts or Social Science or Science"
+  },
+  "Urban and Regional Planning": {
+    "olevel_raw": "English Language, Mathematics, and any subject from Geography, Biology, Physics, Technical Drawing, Government, Economics",
+    "jamb_raw": "ENG, MAT, and any subject from GEO, CHE, ECO, PHY, GOV, BIO"
+  },
+  "Yoruba": {
+    "olevel_raw": "English Language, Literature In English, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, and any subject from Arts or Social Science"
+  },
+  "Yoruba Education": {
+    "olevel_raw": "English Language, Yoruba Language, and any subject from Arts or Social Science",
+    "jamb_raw": "ENG, YOR, and any subject from Arts, GEO, Arts"
+  },
+  "Zoology": {
+    "olevel_raw": "English Language, Mathematics, Biology, Chemistry, and any subject from Geography, Science",
+    "jamb_raw": "ENG, BIO, and any subject from PHY, CHE, MAT"
+  }
+}

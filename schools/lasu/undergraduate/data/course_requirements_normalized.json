@@ -1,0 +1,4329 @@
+{
+  "Accounting": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Accounting Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Aerospace Engineering": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "fma"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "Agricultural Economics and Farm Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy",
+          "geo",
+          "eco",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che",
+        "bio",
+        "agr"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy"
+        ]
+      ]
+    }
+  },
+  "Agricultural Extension and Rural Development": {
+    "olevel": {
+      "required": [
+        "eng",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy",
+          "geo",
+          "eco",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che",
+        "bio",
+        "agr"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy"
+        ]
+      ]
+    }
+  },
+  "Animal Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy",
+          "geo",
+          "eco",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che",
+        "bio",
+        "agr"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy"
+        ]
+      ]
+    }
+  },
+  "Arabic": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "ara"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Arabic Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "ara"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "ara"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Architecture": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "tdr",
+          "geo",
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "bio",
+          "eco"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "geo",
+          "art",
+          "eco"
+        ]
+      ]
+    }
+  },
+  "Banking and Finance": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "com",
+          "acc"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco",
+        "gov",
+        "geo"
+      ],
+      "flexible": []
+    }
+  },
+  "Biochemistry": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "bio",
+        "che",
+        "phy",
+        "mat"
+      ],
+      "flexible": []
+    }
+  },
+  "Biology Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "bio",
+        "che"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "che",
+          "mat",
+          "phy"
+        ]
+      ]
+    }
+  },
+  "Botany": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "bio",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Building": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "tdr",
+          "eco",
+          "geo",
+          "wdw",
+          "bld"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "geo",
+          "che"
+        ]
+      ]
+    }
+  },
+  "Business Administration": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "acc",
+          "com",
+          "gov",
+          "eco"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "com",
+          "geo",
+          "gov"
+        ]
+      ]
+    }
+  },
+  "Business Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "com",
+          "acc",
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "bkp"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "geo",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art"
+        ]
+      ]
+    }
+  },
+  "Chemical Engineering": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "Chemistry": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "bio",
+          "mat"
+        ]
+      ]
+    }
+  },
+  "Chemistry Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "bio",
+          "mat"
+        ]
+      ]
+    }
+  },
+  "Christian Religious Studies": {
+    "olevel": {
+      "required": [
+        "eng",
+        "crs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "crs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art"
+        ]
+      ]
+    }
+  },
+  "Christian Religious Studies Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "crs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "crs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Civil Engineering": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "tdr",
+          "fma",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "Common/Civil Law": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Computer Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "fma",
+          "csc",
+          "phy",
+          "bio",
+          "agr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "bio",
+          "che",
+          "agr",
+          "eco",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Computer Science Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "Crop Production": {
+    "olevel": {
+      "required": [
+        "eng",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy",
+          "geo",
+          "eco",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che",
+        "bio",
+        "agr"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy"
+        ]
+      ]
+    }
+  },
+  "Cyber Security": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "fma",
+          "csc",
+          "phy",
+          "bio",
+          "agr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "bio",
+          "che",
+          "agr",
+          "eco",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Data Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "fma",
+          "csc",
+          "phy",
+          "bio",
+          "agr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "bio",
+          "che",
+          "agr",
+          "eco",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Dentistry": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Early Childhood Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Economics": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Economics Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "his",
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art"
+        ]
+      ]
+    }
+  },
+  "Educational Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Educational Technology": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Electronics and Computer Engineering": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "English Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "English Language": {
+    "olevel": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Environmental Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "geo",
+          "eco",
+          "bio",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "mat",
+          "geo",
+          "bio",
+          "agr"
+        ]
+      ]
+    }
+  },
+  "Estate Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "che",
+          "phy",
+          "com",
+          "bio",
+          "tdr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "che",
+          "phy",
+          "geo",
+          "bio"
+        ]
+      ]
+    }
+  },
+  "Fine Arts": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "eco",
+          "met",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "eco",
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Fisheries and Aquatic Biology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "che",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "geo",
+          "eco"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "che",
+        "bio",
+        "agr"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "mat"
+        ]
+      ]
+    }
+  },
+  "French": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "French Language Education": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Geography and Planning": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "geo"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "geo"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Geography Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "geo"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "gov",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Guidance and Counselling": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Health Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "History and International Studies": {
+    "olevel": {
+      "required": [
+        "eng",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "gov",
+        "his"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "History Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "gov",
+        "his"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy"
+        ]
+      ]
+    }
+  },
+  "Industrial Design": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "tdr",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "Industrial Engineering and Production": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "geo",
+          "eco",
+          "tdr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "phy",
+          "che",
+          "geo",
+          "eco",
+          "bio"
+        ]
+      ]
+    }
+  },
+  "Industrial Relations and Personnel Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Information and Communication Technology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "fma",
+          "csc",
+          "phy",
+          "bio",
+          "agr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "bio",
+          "che",
+          "agr",
+          "eco",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Insurance": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "acc",
+          "com",
+          "gov"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Islamic and Common Law": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Islamic Religious Studies": {
+    "olevel": {
+      "required": [
+        "eng",
+        "irs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "irs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art"
+        ]
+      ]
+    }
+  },
+  "Islamic Religious Studies Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "irs"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "irs",
+        "ara"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Library and Information Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Linguistics": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Local Government Development and Administration": {
+    "olevel": {
+      "required": [
+        "eng",
+        "eco",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "eco",
+        "gov",
+        "his"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Logistics and Supply Chain Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo",
+          "com",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr",
+          "eco",
+          "gov",
+          "his",
+          "crs",
+          "irs",
+          "sst"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Marketing": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "mkt",
+          "com",
+          "bkp",
+          "eco",
+          "acc",
+          "gov"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Mass Communication": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Mathematics": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "bio",
+          "eco",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "che",
+        "phy"
+      ],
+      "flexible": []
+    }
+  },
+  "Mathematics Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio"
+        ]
+      ]
+    }
+  },
+  "Mechanical Engineering": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": []
+    }
+  },
+  "Medical Laboratory Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Medicine and Surgery": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Microbiology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "bio",
+        "che",
+        "phy",
+        "mat"
+      ],
+      "flexible": []
+    }
+  },
+  "Music": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Music Education": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Nursing": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Peace Studies": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Pharmacology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Pharmacy": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Philosophy": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Physical and Health Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Physics": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Physics Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "mat",
+        "che"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Physiology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Physiotheraphy": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Political Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "gov",
+        "his"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Political Science Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "gov",
+        "his"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Portuguese/English": {
+    "olevel": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Project Management Technology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "phy",
+          "bio",
+          "gov",
+          "his",
+          "geo",
+          "crs",
+          "irs",
+          "sst",
+          "com",
+          "che",
+          "agr",
+          "fma"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "mat",
+          "eco",
+          "geo",
+          "che",
+          "phy",
+          "bio"
+        ]
+      ]
+    }
+  },
+  "Psychology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "com",
+          "eco",
+          "geo",
+          "gov"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Public Administration": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "gov",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco",
+        "gov"
+      ],
+      "flexible": []
+    }
+  },
+  "Quantity Surveying": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "tdr",
+          "geo",
+          "eco",
+          "bio"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "geo",
+          "che"
+        ]
+      ]
+    }
+  },
+  "Radiography and Radiation Science": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Science Laboratory Technology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "phy",
+        "che",
+        "bio"
+      ],
+      "flexible": []
+    }
+  },
+  "Social Studies and Civic Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "gov"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Sociology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "gov",
+        "his"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "com",
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "geo",
+          "sst"
+        ]
+      ]
+    }
+  },
+  "Software Engineering": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "fma",
+          "csc",
+          "phy",
+          "bio",
+          "agr",
+          "geo"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "bio",
+          "che",
+          "agr",
+          "eco",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Special Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Survey and Geo-Informatics": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "che",
+          "tdr",
+          "dpr",
+          "geo",
+          "eco",
+          "bio"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "eco",
+          "geo",
+          "che",
+          "bio"
+        ]
+      ]
+    }
+  },
+  "Taxation": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "bkp",
+          "acc",
+          "com",
+          "gov",
+          "civ"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "com",
+          "gov",
+          "eco"
+        ]
+      ]
+    }
+  },
+  "Theatre and Film Arts": {
+    "olevel": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Transport Management and Operations": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma",
+          "geo",
+          "com",
+          "acc",
+          "bkp",
+          "mkt",
+          "ins",
+          "dpr",
+          "eco",
+          "gov",
+          "his",
+          "crs",
+          "irs",
+          "sst"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "phy"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    }
+  },
+  "Urban and Regional Planning": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "bio",
+          "phy",
+          "tdr",
+          "gov",
+          "eco"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "che",
+          "eco",
+          "phy",
+          "gov",
+          "bio"
+        ]
+      ]
+    }
+  },
+  "Yoruba": {
+    "olevel": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    }
+  },
+  "Yoruba Education": {
+    "olevel": {
+      "required": [
+        "eng",
+        "yor"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "yor"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "geo"
+        ]
+      ]
+    }
+  },
+  "Zoology": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "bio",
+        "che"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "phy",
+          "che",
+          "bio",
+          "agr",
+          "fma"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "bio"
+      ],
+      "flexible": [
+        [
+          "phy",
+          "che",
+          "mat"
+        ]
+      ]
+    }
+  }
+}
