@@ -4,55 +4,59 @@ from dotenv import load_dotenv
 from langchain_community.document_loaders import TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings
-from langchain_community.vectorstores import Chroma
+from langchain_pinecone import PineconeVectorStore
+from pinecone import Pinecone
 
 load_dotenv()
 
-MD_FILE = "schools/lasu/undergraduate/lasu_course_requirements.md"
-CHROMA_DIR = "./chroma_db"
-BATCH_SIZE = 50  # embed 50 chunks at a time, well under the 100/min cap
+MD_FILES = [
+    "schools/lasu/undergraduate/lasu_UG_data.md",
+    "schools/lasu/undergraduate/lasu_course_requirements.md",
+    "schools/lasu/undergraduate/lasu_iive_details.md",
+]
 
 
-def ingest_with_retry(vector_store, chunks, batch_size=BATCH_SIZE, delay=40):
-    """Embed in small batches with a pause between each to avoid quota errors."""
-    total = len(chunks)
-    for i in range(0, total, batch_size):
-        batch = chunks[i: i + batch_size]
-        print(f"  💾 Embedding batch {i // batch_size + 1} "
-              f"({i + 1}–{min(i + batch_size, total)} of {total})...")
-        vector_store.add_documents(batch)
-        if i + batch_size < total:
-            print(f"  ⏳ Pausing {delay}s to respect rate limit...")
-            time.sleep(delay)
-
-
-def ingest_md_to_vector_db():
-    if not os.path.exists(MD_FILE):
-        print(f"❌ ERROR: Could not find '{MD_FILE}'")
+def ingest_file(md_file: str, index, embeddings):
+    if not os.path.exists(md_file):
+        print(f"❌ File not found: {md_file}")
         return
 
-    print(f"📖 Loading {MD_FILE}...")
-    loader = TextLoader(MD_FILE, encoding="utf-8")
-    raw_documents = loader.load()
-    print(f"✅ Loaded {len(raw_documents)} document(s).")
+    print(f"📖 Loading {md_file}...")
+    loader = TextLoader(md_file, encoding="utf-8")
+    documents = loader.load()
 
-    print("✂️ Splitting into chunks...")
     splitter = RecursiveCharacterTextSplitter(chunk_size=700, chunk_overlap=100)
-    chunks = splitter.split_documents(raw_documents)
-    print(f"✅ {len(chunks)} chunks generated.")
+    chunks = splitter.split_documents(documents)
+    print(f"✅ {len(chunks)} chunks generated")
 
-    print("🧠 Initializing embeddings...")
+    # Delete existing vectors for this file
+    try:
+        index.delete(filter={"source": md_file})
+        print(f"🧹 Cleared old vectors for {md_file}")
+    except Exception:
+        pass  # index may be empty on first run
+
+    print(f"💾 Uploading to Pinecone...")
+    PineconeVectorStore.from_documents(
+        documents=chunks,
+        embedding=embeddings,
+        index_name=os.getenv("PINECONE_INDEX"),
+    )
+    print(f"✅ Done — {md_file}\n")
+    time.sleep(1)  # small delay between files
+
+
+def main():
     embeddings = OpenAIEmbeddings(model="text-embedding-3-small")
-    vector_store = Chroma(persist_directory=CHROMA_DIR, embedding_function=embeddings)
+    pc = Pinecone(api_key=os.getenv("PINECONE_API_KEY"))
+    index = pc.Index(os.getenv("PINECONE_INDEX"))
 
-    print(f"🧹 Clearing old chunks from '{MD_FILE}'...")
-    vector_store._collection.delete(where={"source": MD_FILE})
+    print(f"🚀 Ingesting {len(MD_FILES)} files into Pinecone...\n")
+    for md_file in MD_FILES:
+        ingest_file(md_file, index, embeddings)
 
-    print(f"💾 Ingesting {len(chunks)} chunks in batches of {BATCH_SIZE}...")
-    ingest_with_retry(vector_store, chunks)
-
-    print(f"🎉 Done. '{MD_FILE}' fully ingested into {CHROMA_DIR}.")
+    print("🎉 All files ingested successfully!")
 
 
 if __name__ == "__main__":
-    ingest_md_to_vector_db()
+    main()
