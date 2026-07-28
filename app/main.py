@@ -33,6 +33,8 @@ def get_time_greeting() -> str:
     else:
         return "night"
 
+def get_current_date() -> str:
+    return datetime.now().strftime("%A, %B %d, %Y")
 
 async def _save_and_return(user_id: str, session_id: str, reply: str) -> AssistantResponse:
     """Helper to always save assistant reply before returning."""
@@ -171,6 +173,7 @@ async def process_screening_query(payload: UserRequest):
             retrieved_rag_text=retrieved_rag_text,
             aggregate_block=aggregate_block + "\n" + matching_block,
             time_of_day=time_of_day,
+            current_date=get_current_date(),
             history=history,
         )
     except Exception as err:

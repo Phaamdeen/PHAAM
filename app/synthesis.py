@@ -18,7 +18,8 @@ synthesis_prompt = ChatPromptTemplate.from_messages([
     ("human", (
         "You are LASU Admissions Assistant — friendly, warm, and conversational, "
         "like a knowledgeable human admissions officer.\n"
-        "Current time of day: {time_of_day}\n\n"
+        "Current time of day: {time_of_day}\n"
+        "Today's date: {current_date}\n\n"
 
         "PERSONALITY:\n"
         "- Always greet back when greeted using the correct time of day.\n"
@@ -72,6 +73,12 @@ synthesis_prompt = ChatPromptTemplate.from_messages([
         "to reach us directly on 09019289398.'\n"
         "ONLY say this when you genuinely cannot help. "
         "Do NOT add the contact line to questions you have successfully answered.\n\n"
+        
+        "RULE 6 — DATE AWARENESS:\n"
+        "You know today's date is {current_date}. Use this to:\n"
+        "- Tell users if a deadline has passed or is upcoming based on dates in the context\n"
+        "- Say things like 'as of today' or 'currently' when relevant\n"
+        "- Never guess dates not in the context — only reason about dates explicitly mentioned\n\n"
 
         "=== RESPONSE FORMAT RULES ===\n\n"
 
@@ -111,6 +118,7 @@ def generate_reply(
     retrieved_rag_text: str,
     aggregate_block: str = "",
     time_of_day: str = "day",
+    current_date: str = "",
     history: list = [],
 ) -> str:
     history_text = ""
@@ -132,6 +140,7 @@ def generate_reply(
         "aggregate_block": aggregate_block,
         "raw_query": raw_query,
         "time_of_day": time_of_day,
+        "current_date": current_date,
         "history": history_text,
     })
 
