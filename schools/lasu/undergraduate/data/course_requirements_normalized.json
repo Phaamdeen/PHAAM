@@ -79,6 +79,37 @@
       ]
     }
   },
+  "Advertising": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
+    }
+  },
   "Aerospace Engineering": {
     "olevel": {
       "required": [
@@ -499,6 +530,37 @@
           "geo"
         ]
       ]
+    }
+  },
+  "Broadcasting": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
     }
   },
   "Building": {
@@ -1095,6 +1157,37 @@
       ]
     }
   },
+  "Development Communication Studies": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
+    }
+  },
   "Early Childhood Education": {
     "olevel": {
       "required": [
@@ -1528,6 +1621,37 @@
       ]
     }
   },
+  "Entrepreneurship": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat"
+      ],
+      "flexible": [
+        [
+          "geo",
+          "acc",
+          "com",
+          "gov",
+          "eco"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [
+        "eng",
+        "mat",
+        "eco"
+      ],
+      "flexible": [
+        [
+          "com",
+          "geo",
+          "gov"
+        ]
+      ]
+    }
+  },
   "Environmental Management": {
     "olevel": {
       "required": [
@@ -1593,6 +1717,67 @@
           "bio"
         ]
       ]
+    }
+  },
+  "Film and Multimedia": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
+    }
+  },
+  "Film Production": {
+    "olevel": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
     }
   },
   "Fine Arts": {
@@ -2307,6 +2492,37 @@
       ]
     }
   },
+  "Information and Media Studies": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
+    }
+  },
   "Insurance": {
     "olevel": {
       "required": [
@@ -2492,6 +2708,37 @@
           "com"
         ]
       ]
+    }
+  },
+  "Journalism and Media Studies": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
     }
   },
   "Library and Information Science": {
@@ -3719,6 +3966,37 @@
       "flexible": []
     }
   },
+  "Public Relations": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
+    }
+  },
   "Quantity Surveying": {
     "olevel": {
       "required": [
@@ -3988,6 +4266,37 @@
       ]
     }
   },
+  "Strategic Communication": {
+    "olevel": {
+      "required": [
+        "eng",
+        "mat",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
+    }
+  },
   "Survey and Geo-Informatics": {
     "olevel": {
       "required": [
@@ -4101,6 +4410,36 @@
           "com"
         ]
       ]
+    }
+  },
+  "Tourism and Hospitality Management": {
+    "olevel": {
+      "required": [
+        "eng",
+        "lit"
+      ],
+      "flexible": [
+        [
+          "lit",
+          "gov",
+          "crs",
+          "irs",
+          "his",
+          "fre",
+          "yor",
+          "ara",
+          "mus",
+          "art",
+          "eco",
+          "geo",
+          "sst",
+          "com"
+        ]
+      ]
+    },
+    "jamb": {
+      "required": [],
+      "flexible": []
     }
   },
   "Transport Management and Operations": {

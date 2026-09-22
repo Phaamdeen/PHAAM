@@ -13,6 +13,10 @@ MD_FILES = [
     "schools/lasu/undergraduate/lasu_UG_data.md",
     "schools/lasu/undergraduate/lasu_course_requirements.md",
     "schools/lasu/undergraduate/lasu_iive_details.md",
+    "schools/lasu/undergraduate/lasu_hostel.md",
+    "schools/lasu/lasu_other_programs/lasu_jupeb.md",
+    "schools/lasu/lasu_other_programs/lasu_part_time.md",
+    "schools/lasu/lasu_other_programs/lasu_predegree.md",
 ]
 
 

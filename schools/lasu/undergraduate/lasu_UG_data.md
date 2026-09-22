@@ -21,10 +21,20 @@
 **Campus:** Ojo
 
 - Mass Communication is offered under the Faculty of Communication & Media Studies at the Ojo campus.
+- Advertising is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Broadcasting is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Development Communication Studies is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Film and Multimedia is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Film Production is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Information and Media Studies is offered under the Faculty of Communication & Media Studies at the Ojo campus.
+- Journalism and Media Studies is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Public Relations is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
+- Strategic Communication is offered under the Faculty of Communication & Media Studies at the Ojo campus. 
 
 ## Faculty of Education
 **Campus:** Ojo
 
+- Accounting Education is offered under the Faculty of Education at the Ojo campus. 
 - Arabic Education is offered under the Faculty of Education at the Ojo campus.
 - Biology Education is offered under the Faculty of Education at the Ojo campus.
 - Business Education is offered under the Faculty of Education at the Ojo campus.
@@ -34,6 +44,7 @@
 - Early Childhood Education is offered under the Faculty of Education at the Ojo campus.
 - Economics Education is offered under the Faculty of Education at the Ojo campus.
 - Educational Management is offered under the Faculty of Education at the Ojo campus.
+- Educational Technology is offered under the Faculty of Education at the Ojo campus. 
 - English Education is offered under the Faculty of Education at the Ojo campus.
 - French Education is offered under the Faculty of Education at the Ojo campus.
 - Geography Education is offered under the Faculty of Education at the Ojo campus.
@@ -86,13 +97,16 @@
 - Accounting is offered under the Faculty of Management Sciences at the Ojo campus.
 - Banking & Finance is offered under the Faculty of Management Sciences at the Ojo campus.
 - Business Administration is offered under the Faculty of Management Sciences at the Ojo campus.
+- Entrepreneurship is offered under the Faculty of Management Sciences at the Ojo campus. 
 - Industrial Relations & Human Resource Management is offered under the Faculty of Management Sciences at the Ojo campus.
 - Insurance is offered under the Faculty of Management Sciences at the Ojo campus.
 - Local Government Development & Administration is offered under the Faculty of Management Sciences at the Ojo campus.
 - Management Technology is offered under the Faculty of Management Sciences at the Ojo campus.
 - Marketing is offered under the Faculty of Management Sciences at the Ojo campus.
+- Project Management Technology is offered under the Faculty of Management Sciences at the Ojo campus. 
 - Public Administration is offered under the Faculty of Management Sciences at the Ojo campus.
 - Taxation is offered under the Faculty of Management Sciences at the Ojo campus.
+- Tourism and Hospitality Management is offered under the Faculty of Management Sciences at the Ojo campus. 
 
 ## Faculty of Science
 **Campus:** Ojo
