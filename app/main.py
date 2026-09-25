@@ -68,13 +68,27 @@ async def process_screening_query(payload: UserRequest):
             )
         raise HTTPException(status_code=500, detail=f"Extraction layer failure: {err_str}")
 
+    # List of keywords that indicate a general programme/policy question
+    # not a specific course lookup — skip course existence check for these
+    PROGRAMME_KEYWORDS = [
+        "jupeb", "pre-degree", "pre degree", "predegree",
+        "diploma", "part-time", "part time", "pt", "postgraduate",
+        "pg", "masters", "phd", "nce", "direct entry",
+        "hostel", "accommodation", "fee", "school fee",
+        "iive", "indigene", "screening", "news", "update",
+        "admission", "form", "portal", "registration",
+    ]
+
+    def is_programme_question(text: str) -> bool:
+        text_lower = text.lower()
+        return any(keyword in text_lower for keyword in PROGRAMME_KEYWORDS)
+
     # --- COURSE EXISTENCE CHECK ---
-    if data_profile.requested_course:
+    # Course existence check — only for specific course lookups
+    if data_profile.requested_course and not is_programme_question(raw_query):
         if not course_exists(data_profile.requested_course):
             similar = find_similar_courses(data_profile.requested_course)
-            suggestion_text = ""
-            if similar:
-                suggestion_text = f" You might be looking for one of these: {', '.join(similar)}."
+            suggestion_text = f" You might be looking for: {', '.join(similar)}." if similar else ""
             return await _save_and_return(
                 user_id, session_id,
                 f"LASU does not offer {data_profile.requested_course}.{suggestion_text} "

@@ -18,7 +18,7 @@ Candidates are eligible to apply for Direct Entry if they have:
 
 **and**, in either case, the required five (5) O'Level credits.
 
-## Available Programmes
+## Available Part-Time(PT) courses/programmes
 
 **Faculty of Arts**
 - English Language
