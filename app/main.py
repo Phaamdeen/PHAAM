@@ -1,4 +1,6 @@
-from fastapi import FastAPI, HTTPException
+import os
+from fastapi import FastAPI, HTTPException, Request, BackgroundTasks
+from app.telegram import send_telegram_message, send_typing
 from app.database import (
     get_or_create_session, save_message, load_history,
     get_session_id_for_user, save_feedback, AsyncSessionLocal, text
@@ -17,6 +19,8 @@ from schools.lasu.undergraduate.lasu_aggregate import compute_screening_aggregat
 from datetime import datetime
 
 app = FastAPI(title="LASU Admission Screener API")
+
+TELEGRAM_WEBHOOK_SECRET = os.getenv("TELEGRAM_WEBHOOK_SECRET")
 
 CALC_KEYWORDS = [
     "calculate", "aggregate", "screening score",
@@ -278,3 +282,59 @@ async def get_unanswered_questions():
             }
             for r in rows
         ]
+
+
+
+WELCOME_MESSAGE = (
+    "Hi! 👋 I'm phaam, your LASU admissions assistant.\n\n"
+    "I can help you with:\n"
+    "• Course requirements (O'Level & JAMB subjects)\n"
+    "• Courses you qualify for based on your results\n"
+    "• Aggregate score calculation\n"
+    "• Admission rules, IIVE, hostel fees and more\n\n"
+    "Just type your question!"
+)
+
+
+async def handle_telegram_message(chat_id: int, text: str):
+    """Run the normal chat pipeline and send the reply back to Telegram."""
+    try:
+        await send_typing(chat_id)
+        payload = UserRequest(message=text, user_id=f"tg_{chat_id}")
+        response = await process_screening_query(payload)
+        await send_telegram_message(chat_id, response.reply)
+    except Exception as err:
+        print(f"Telegram handler error: {err}")
+        await send_telegram_message(
+            chat_id,
+            "I'm having a little trouble thinking right now 🤔 — please try again in a moment!",
+        )
+
+
+@app.post("/telegram/webhook")
+async def telegram_webhook(request: Request, background_tasks: BackgroundTasks):
+    # Reject anything that isn't genuinely from Telegram
+    if request.headers.get("X-Telegram-Bot-Api-Secret-Token") != TELEGRAM_WEBHOOK_SECRET:
+        raise HTTPException(status_code=403, detail="Forbidden")
+
+    update = await request.json()
+    message = update.get("message")
+    if not message:
+        return {"status": "ignored"}
+
+    chat_id = message["chat"]["id"]
+    text = message.get("text")
+
+    if not text:
+        await send_telegram_message(
+            chat_id, "I can only read text messages for now. Please type your question 🙂"
+        )
+        return {"status": "ok"}
+
+    if text.startswith("/start"):
+        await send_telegram_message(chat_id, WELCOME_MESSAGE)
+        return {"status": "ok"}
+
+    # Reply to Telegram immediately, process in the background
+    background_tasks.add_task(handle_telegram_message, chat_id, text)
+    return {"status": "ok"}
