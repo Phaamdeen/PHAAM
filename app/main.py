@@ -1,6 +1,9 @@
 import os
 from fastapi import FastAPI, HTTPException, Request, BackgroundTasks
-from app.telegram import send_telegram_message, send_typing
+from app.telegram import (
+    send_telegram_message, send_typing,
+    send_feedback_prompt, answer_callback,
+)
 from app.database import (
     get_or_create_session, save_message, load_history,
     get_session_id_for_user, save_feedback, AsyncSessionLocal, text
@@ -314,6 +317,32 @@ async def handle_telegram_message(chat_id: int, text: str):
             "I'm having a little trouble thinking right now 🤔 — please try again in a moment!",
         )
 
+async def handle_feedback_callback(callback: dict):
+    data = callback.get("data", "")
+    if not data.startswith("fb:"):
+        return
+
+    chat_id = callback["message"]["chat"]["id"]
+    user_id = f"tg_{chat_id}"
+    parts = data.split(":")
+
+    thumbs_up, star_rating = None, None
+    if parts[1] == "up":
+        thumbs_up = True
+    elif parts[1] == "down":
+        thumbs_up = False
+    elif parts[1] == "star":
+        star_rating = int(parts[2])
+
+    session_id = await get_session_id_for_user(user_id)
+    if session_id:
+        await save_feedback(
+            user_id=user_id,
+            session_id=session_id,
+            thumbs_up=thumbs_up,
+            star_rating=star_rating,
+        )
+    await answer_callback(callback["id"], "Thanks for your feedback! 🙏")
 
 @app.post("/telegram/webhook")
 async def telegram_webhook(request: Request, background_tasks: BackgroundTasks):
@@ -322,6 +351,13 @@ async def telegram_webhook(request: Request, background_tasks: BackgroundTasks):
         raise HTTPException(status_code=403, detail="Forbidden")
 
     update = await request.json()
+
+    # Button taps arrive as "callback_query", not "message"
+    callback = update.get("callback_query")
+    if callback:
+        background_tasks.add_task(handle_feedback_callback, callback)
+        return {"status": "ok"}
+
     message = update.get("message")
     if not message:
         return {"status": "ignored"}
@@ -339,6 +375,17 @@ async def telegram_webhook(request: Request, background_tasks: BackgroundTasks):
         await send_telegram_message(chat_id, WELCOME_MESSAGE)
         return {"status": "ok"}
 
-    # Reply to Telegram immediately, process in the background
+    if text.startswith("/feedback"):
+        comment = text[len("/feedback"):].strip()
+        if comment:
+            user_id = f"tg_{chat_id}"
+            session_id = await get_session_id_for_user(user_id)
+            if session_id:
+                await save_feedback(user_id=user_id, session_id=session_id, free_text=comment)
+            await send_telegram_message(chat_id, "Thank you, your comment has been recorded! 🙏")
+        else:
+            await send_feedback_prompt(chat_id)
+        return {"status": "ok"}
+
     background_tasks.add_task(handle_telegram_message, chat_id, text)
     return {"status": "ok"}
