@@ -165,3 +165,16 @@ async def get_session_id_for_user(user_id: str) -> str | None:
             return str(row[0]) if row else None
 
     return await execute_with_retry(_run)
+
+async def save_unanswered_question(user_id: str, question: str, reply: str):
+    async def _run():
+        async with AsyncSessionLocal() as db:
+            await db.execute(
+                text("""
+                    INSERT INTO unanswered_questions (user_id, question, bot_reply)
+                    VALUES (:user_id, :question, :reply)
+                """),
+                {"user_id": user_id, "question": question, "reply": reply}
+            )
+            await db.commit()
+    return await execute_with_retry(_run)

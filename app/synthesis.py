@@ -113,6 +113,7 @@ synthesis_prompt = ChatPromptTemplate.from_messages([
 synthesis_chain = synthesis_prompt | llm
 
 
+
 def generate_reply(
     raw_query: str,
     retrieved_rag_text: str,
@@ -156,3 +157,6 @@ def generate_reply(
         reply = reply + f"\n\nFor further assistance, feel free to reach us directly on 09019289398."
 
     return reply
+
+def could_not_answer(reply: str) -> bool:
+    return any(phrase in reply.lower() for phrase in UNABLE_TO_ANSWER_PHRASES)

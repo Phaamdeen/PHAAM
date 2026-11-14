@@ -11,6 +11,8 @@ from app.matching import (
     check_eligibility, suggest_courses,
     format_eligibility_block, format_suggestions_block, course_exists, find_similar_courses
 )
+from app.database import save_unanswered_question
+from app.synthesis import could_not_answer
 from schools.lasu.undergraduate.lasu_aggregate import compute_screening_aggregate
 from datetime import datetime
 
@@ -190,6 +192,9 @@ async def process_screening_query(payload: UserRequest):
             current_date=get_current_date(),
             history=history,
         )
+        if could_not_answer(reply_text):
+            await save_unanswered_question(user_id, raw_query, reply_text)
+
     except Exception as err:
         err_str = str(err)
         if "RESOURCE_EXHAUSTED" in err_str or "429" in err_str:
@@ -251,3 +256,25 @@ async def get_stats():
             "average_rating": avg_rating.scalar(),
             "active_today": active_today.scalar(),
         }
+
+@app.get("/admin/unanswered")
+async def get_unanswered_questions():
+    async with AsyncSessionLocal() as db:
+        result = await db.execute(
+            text("""
+                SELECT question, COUNT(*) as asked_count,
+                MAX(created_at) as last_asked
+                FROM unanswered_questions
+                GROUP BY question
+                ORDER BY asked_count DESC
+            """)
+        )
+        rows = result.fetchall()
+        return [
+            {
+                "question": r[0],
+                "asked_count": r[1],
+                "last_asked": r[2]
+            }
+            for r in rows
+        ]
