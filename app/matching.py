@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
-
+import re
+import difflib
 _data_path = Path(__file__).resolve().parent.parent / "schools" / "lasu" / "undergraduate" / "data" / "course_requirements_normalized.json"
 
 with open(_data_path, encoding="utf-8") as f:
@@ -37,26 +38,39 @@ def get_course_requirements(course_name: str) -> dict | None:
     return None
 
 
+def _canon(text: str) -> str:
+    """Normalize for comparison: lowercase, '&' -> 'and', strip punctuation."""
+    text = text.lower().replace("&", " and ")
+    text = re.sub(r"[^a-z0-9 ]", " ", text)
+    return " ".join(text.split())
+
+
+_CANON_TO_NAME = {_canon(name): name for name in COURSE_REQUIREMENTS}
+
+
+def resolve_course(course_name: str, cutoff: float = 0.85) -> str | None:
+    """
+    Map whatever the user typed to the official LASU course name.
+    Returns the canonical name, or None if nothing is close enough.
+    """
+    canon = _canon(course_name)
+    if canon in _CANON_TO_NAME:  # exact match after normalization
+        return _CANON_TO_NAME[canon]
+
+    close = difflib.get_close_matches(canon, _CANON_TO_NAME.keys(), n=1, cutoff=cutoff)
+    return _CANON_TO_NAME[close[0]] if close else None
+
+
 def course_exists(course_name: str) -> bool:
-    """Check if a course exists in LASU's course list."""
-    return any(
-        name.lower() == course_name.lower().strip()
-        for name in COURSE_REQUIREMENTS.keys()
-    )
+    return resolve_course(course_name) is not None
 
 
 def find_similar_courses(course_name: str, limit: int = 3) -> list[str]:
-    """Find courses with similar names for suggestions."""
-    course_name_lower = course_name.lower()
-    matches = []
-    for name in COURSE_REQUIREMENTS.keys():
-        if any(
-            word in name.lower()
-            for word in course_name_lower.split()
-            if len(word) > 3
-        ):
-            matches.append(name)
-    return matches[:limit]
+    """Closest official course names, for 'did you mean' suggestions."""
+    close = difflib.get_close_matches(
+        _canon(course_name), _CANON_TO_NAME.keys(), n=limit, cutoff=0.5
+    )
+    return [_CANON_TO_NAME[c] for c in close]
 
 
 def check_eligibility(

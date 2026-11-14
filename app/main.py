@@ -11,7 +11,7 @@ from app.rag import get_rag_context
 from app.synthesis import generate_reply
 from app.matching import (
     check_eligibility, suggest_courses,
-    format_eligibility_block, format_suggestions_block, course_exists, find_similar_courses
+    format_eligibility_block, format_suggestions_block, find_similar_courses, resolve_course
 )
 from app.database import save_unanswered_question
 from app.synthesis import could_not_answer
@@ -92,7 +92,8 @@ async def process_screening_query(payload: UserRequest):
     # --- COURSE EXISTENCE CHECK ---
     # Course existence check — only for specific course lookups
     if data_profile.requested_course and not is_programme_question(raw_query):
-        if not course_exists(data_profile.requested_course):
+        resolved = resolve_course(data_profile.requested_course)
+        if resolved is None:
             similar = find_similar_courses(data_profile.requested_course)
             suggestion_text = f" You might be looking for: {', '.join(similar)}." if similar else ""
             return await _save_and_return(
@@ -100,6 +101,9 @@ async def process_screening_query(payload: UserRequest):
                 f"LASU does not offer {data_profile.requested_course}.{suggestion_text} "
                 f"Feel free to ask me about any course you're interested in!"
             )
+        # Overwrite with the official name so eligibility and aggregate
+        # lookups downstream match exactly
+        data_profile.requested_course = resolved
 
     user_wants_calculation = any(k in raw_query.lower() for k in CALC_KEYWORDS)
 
