@@ -20,6 +20,7 @@ from app.database import save_unanswered_question
 from app.synthesis import could_not_answer
 from schools.lasu.undergraduate.lasu_aggregate import compute_screening_aggregate
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 app = FastAPI(title="LASU Admission Screener API")
 
@@ -31,19 +32,20 @@ CALC_KEYWORDS = [
 ]
 
 
+LAGOS_TZ = ZoneInfo("Africa/Lagos")
+
 def get_time_greeting() -> str:
-    hour = datetime.now().hour
+    hour = datetime.now(LAGOS_TZ).hour
     if 5 <= hour < 12:
         return "morning"
     elif 12 <= hour < 17:
         return "afternoon"
-    elif 17 <= hour < 21:
-        return "evening"
     else:
-        return "night"
+        return "evening"  # "Good night" is a farewell in English, so late hours still use "evening"
+
 
 def get_current_date() -> str:
-    return datetime.now().strftime("%A, %B %d, %Y")
+    return datetime.now(LAGOS_TZ).strftime("%A, %B %d, %Y")
 
 async def _save_and_return(user_id: str, session_id: str, reply: str) -> AssistantResponse:
     """Helper to always save assistant reply before returning."""
