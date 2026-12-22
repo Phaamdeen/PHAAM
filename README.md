@@ -32,6 +32,9 @@ to other Nigerian universities.
 | Lagos State University (LASU) | ✅ Active |
 | Other universities | 🔜 Coming soon |
 
+## Test on Telegram
+# https://t.me/phaam_bot
+
 ## Setup
 
 ```bash
