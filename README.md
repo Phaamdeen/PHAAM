@@ -1,4 +1,4 @@
-# EduBot — AI University Admissions Assistant
+# PHAAM — AI University Admissions Assistant
 
 An intelligent admissions chatbot that helps prospective university students 
 navigate the admission process through natural language conversation.
